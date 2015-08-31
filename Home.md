@@ -3,7 +3,7 @@ Here you can find more information about this project and his goals.
 
 ### Navigation
 - roadmap
-- realeases
+- [realeases](https://github.com/Roba1993/octo-chat/wiki/Realeases)
 - images
 - technical insight
 
